@@ -37,21 +37,21 @@ I21.3,Cardiac: STEMI,Cardiac: STEMI,Cardiac - Chest Pain/ACS,STEMI,50
 I21.3,Cardiac- ST Elevation (STEMI),Cardiac- ST Elevation (STEMI),Cardiac - Chest Pain/ACS,STEMI,18
 I46.9,Cardiac Arrest,Cardiac Arrest,Cardiac Arrest,Cardiac Arrest,365
 I46.9,Cardiac- Cardiac Arrest (Cause Unknown),Cardiac- Cardiac Arrest (Cause Unknown),Cardiac Arrest,Cardiac Arrest,230
-I71.4,"Abdominal Aortic Aneurysm, without rupture (AAA)","Abdominal Aortic Aneurysm, without rupture (AAA)",Cardiac/Vascular - Other,AAA,3
-I49.9,Cardiac: Arrhythmia/Dysrhythmia,Cardiac: Arrhythmia/Dysrhythmia,Cardiac/Vascular - Other,Arrhythmia/Dysrhythmia,216
-I49.9,Cardiac- Arrhythmia/Dysrhythmia,Cardiac- Arrhythmia/Dysrhythmia,Cardiac/Vascular - Other,Arrhythmia/Dysrhythmia,108
-R57.0,Shock- Cardiogenic,Shock- Cardiogenic,Cardiac/Vascular - Other,Cardiogenic Shock,4
-I16.0,Hypertensive,Hypertensive,Cardiac/Vascular - Other,Hypertensive Emergency,509
-I16.9,Hypertensive Emergency,Hypertensive Emergency,Cardiac/Vascular - Other,Hypertensive Emergency,458
-I16.9,Hypertensive Crisis,Hypertensive Crisis,Cardiac/Vascular - Other,Hypertensive Emergency,43
-I95.9,Hypotensive,Hypotensive,Cardiac/Vascular - Other,Hypotension/Shock,248
-R57.9,Hypotension/Shock,Hypotension/Shock,Cardiac/Vascular - Other,Hypotension/Shock,211
-I95.9,xHypotensive,Hypotensive,Cardiac/Vascular - Other,Hypotension/Shock,1
-I99.9,Other Artery/Vein Problem,Other Artery/Vein Problem,Cardiac/Vascular - Other,Other Vascular,46
-I99.9,Unspecified disorder of circulatory system,Unspecified disorder of circulatory system,Cardiac/Vascular - Other,Other Vascular,1
-I47.1,Cardiac - Supraventricular tachycardia,Cardiac - Supraventricular tachycardia,Cardiac/Vascular - Other,SVT,39
-R00.0,Cardiac - Tachycardia,Cardiac - Tachycardia,Cardiac/Vascular - Other,Tachycardia,280
-I47.2,Cardiac - Ventricular tachycardia,Cardiac - Ventricular tachycardia,Cardiac/Vascular - Other,Ventricular Tachycardia,9
+I71.4,"Abdominal Aortic Aneurysm, without rupture (AAA)","Abdominal Aortic Aneurysm, without rupture (AAA)",Cardiovascular (Other),AAA,3
+I49.9,Cardiac: Arrhythmia/Dysrhythmia,Cardiac: Arrhythmia/Dysrhythmia,Cardiac Dysrhythmia,Arrhythmia/Dysrhythmia,216
+I49.9,Cardiac- Arrhythmia/Dysrhythmia,Cardiac- Arrhythmia/Dysrhythmia,Cardiac Dysrhythmia,Arrhythmia/Dysrhythmia,108
+R57.0,Shock- Cardiogenic,Shock- Cardiogenic,Hypotension/Shock,Cardiogenic Shock,4
+I16.0,Hypertensive,Hypertensive,Cardiovascular (Other),Hypertensive Emergency,509
+I16.9,Hypertensive Emergency,Hypertensive Emergency,Cardiovascular (Other),Hypertensive Emergency,458
+I16.9,Hypertensive Crisis,Hypertensive Crisis,Cardiovascular (Other),Hypertensive Emergency,43
+I95.9,Hypotensive,Hypotensive,Hypotension/Shock,Hypotension/Shock,248
+R57.9,Hypotension/Shock,Hypotension/Shock,Hypotension/Shock,Hypotension/Shock,211
+I95.9,xHypotensive,Hypotensive,Hypotension/Shock,Hypotension/Shock,1
+I99.9,Other Artery/Vein Problem,Other Artery/Vein Problem,Cardiovascular (Other),Other Vascular,46
+I99.9,Unspecified disorder of circulatory system,Unspecified disorder of circulatory system,Cardiovascular (Other),Other Vascular,1
+I47.1,Cardiac - Supraventricular tachycardia,Cardiac - Supraventricular tachycardia,Cardiac Dysrhythmia,SVT,39
+R00.0,Cardiac - Tachycardia,Cardiac - Tachycardia,Cardiac Dysrhythmia,Tachycardia,280
+I47.2,Cardiac - Ventricular tachycardia,Cardiac - Ventricular tachycardia,Cardiac Dysrhythmia,Ventricular Tachycardia,9
 E86.0,Dehydration,Dehydration,Diabetic/Metabolic/Endocrine,Dehydration/Hypovolemia,180
 E86.9,Dehydration/Hypovolemia,Dehydration/Hypovolemia,Diabetic/Metabolic/Endocrine,Dehydration/Hypovolemia,178
 E86.1,Hypovolemic,Hypovolemic,Diabetic/Metabolic/Endocrine,Dehydration/Hypovolemia,10
@@ -61,7 +61,7 @@ E13.65,Diabetic Hyperglycemia,Diabetic Hyperglycemia,Diabetic/Metabolic/Endocrin
 E13.64,Diabetic Hypoglycemia,Diabetic Hypoglycemia,Diabetic/Metabolic/Endocrine,Hypoglycemia,349
 E13.64,Diabetes- Hypoglycemia,Diabetes- Hypoglycemia,Diabetic/Metabolic/Endocrine,Hypoglycemia,296
 E16.2,Hypoglycemic (Non-Diabetic),Hypoglycemic (Non-Diabetic),Diabetic/Metabolic/Endocrine,Hypoglycemia,79
-R57.1,Shock- Hypovolemic,Shock- Hypovolemic,Diabetic/Metabolic/Endocrine,Hypotension/Shock,2
+R57.1,Shock- Hypovolemic,Shock- Hypovolemic,Hypotension/Shock,Hypotension/Shock,2
 E34.9,Other Endocrine Problem,Other Endocrine Problem,Diabetic/Metabolic/Endocrine,Other Endocrine,63
 T67.5,Heat Related- Exhaustion,Heat Related- Exhaustion,Environmental,Heat-Related (Other),171
 T67.1,Heat Related- Syncope,Heat Related- Syncope,Environmental,Heat-Related (Other),89
@@ -71,13 +71,13 @@ T67.5,xHeat Related- Exhaustion,Heat Related- Exhaustion,Environmental,Heat-Rela
 T67.2,xHeat Related- Heat Cramp,Heat Related- Heat Cramp,Environmental,Heat-Related (Other),2
 T68,Hypothermia,Hypothermia,Environmental,Hypothermia,33
 T68,Hypothermic,Hypothermic,Environmental,Hypothermia,21
-Z04.4,Examination of Alleged Sexual Abuse / Criminal Assault,Examination of Alleged Sexual Abuse / Criminal Assault,Evaluation/No Acute Complaint,Abuse/Assault Exam,106
-Z04.4,Examination of Alleged Sexual Assault/Rape,Examination of Alleged Sexual Assault/Rape,Evaluation/No Acute Complaint,Abuse/Assault Exam,58
-Z04.7,Examination of Alleged Physical Abuse,Examination of Alleged Physical Abuse,Evaluation/No Acute Complaint,Abuse/Assault Exam,43
-Z04.71,Examination of Alleged Adult Physical Abuse,Examination of Alleged Adult Physical Abuse,Evaluation/No Acute Complaint,Abuse/Assault Exam,14
-Z04.72,Examination of Alleged Child Physical Abuse,Examination of Alleged Child Physical Abuse,Evaluation/No Acute Complaint,Abuse/Assault Exam,7
+Z04.4,Examination of Alleged Sexual Abuse / Criminal Assault,Examination of Alleged Sexual Abuse / Criminal Assault,Abuse/Assault,Abuse/Assault Exam,106
+Z04.4,Examination of Alleged Sexual Assault/Rape,Examination of Alleged Sexual Assault/Rape,Abuse/Assault,Abuse/Assault Exam,58
+Z04.7,Examination of Alleged Physical Abuse,Examination of Alleged Physical Abuse,Abuse/Assault,Abuse/Assault Exam,43
+Z04.71,Examination of Alleged Adult Physical Abuse,Examination of Alleged Adult Physical Abuse,Abuse/Assault,Abuse/Assault Exam,14
+Z04.72,Examination of Alleged Child Physical Abuse,Examination of Alleged Child Physical Abuse,Abuse/Assault,Abuse/Assault Exam,7
 Z74.1,Assist with Personal Care (Assist Invalid),Assist with Personal Care (Assist Invalid),Evaluation/No Acute Complaint,Evaluation - Other,186
-Z77.9,Exposure to Health Hazard (Known or Suspected),Exposure to Health Hazard (Known or Suspected),Evaluation/No Acute Complaint,Evaluation - Other,13
+Z77.9,Exposure to Health Hazard (Known or Suspected),Exposure to Health Hazard (Known or Suspected),Poisoning,Evaluation - Other,13
 Z04.9,Examination and/or Observation Unspecified,Examination and/or Observation Unspecified,Evaluation/No Acute Complaint,Exam/Observation,2446
 Z71.1,Feared Complaint with No Findings,Feared Complaint with No Findings,Evaluation/No Acute Complaint,No Findings,3164
 R10.84,Abdominal Pain/Problem,Abdominal Pain/Problem,GI/Abdominal,Abdominal Pain/Problem,1340
@@ -98,7 +98,7 @@ K92.0,GI- Hematemesis,GI- Hematemesis,GI/Abdominal,GI Bleed,42
 R11,Nausea and Vomiting,Nausea and Vomiting,GI/Abdominal,Nausea/Vomiting,1229
 Z49,Encounter for care involving renal dialysis,Encounter for care involving renal dialysis,GU/Renal,Dialysis-Related,76
 itICD.052,Pain (Non-Traumatic)- Flank,Pain (Non-Traumatic)- Flank,GU/Renal,Flank Pain,213
-R58,Hemorrhage (Non-Traumatic),Hemorrhage (Non-Traumatic),General Medical - Other,Bleeding (Non-Traumatic),72
+R58,Hemorrhage (Non-Traumatic),Hemorrhage (Non-Traumatic),Hemorrhage (Non-Traumatic),Bleeding (Non-Traumatic),72
 D49,Cancer Complications,Cancer Complications,General Medical - Other,Cancer Complications,147
 K08.9,Dental Emergency,Dental Emergency,General Medical - Other,Dental Problem,40
 L02.91,Abscess (Cutaneous),Abscess (Cutaneous),General Medical - Other,Dental Problem,32
@@ -219,8 +219,8 @@ G40.909,Seizures,Seizures,Seizure,Seizure,1300
 G40.901,Seizures with Status Epilepticus,Seizures with Status Epilepticus,Seizure,Seizure - Status Epilepticus,170
 I63.9,CVA (Stroke),CVA (Stroke),Stroke/CVA,Stroke/CVA,357
 I63.9,Stroke/CVA,Stroke/CVA,Stroke/CVA,Stroke/CVA,335
-T67.0,Heat Related- Heatstroke,Heat Related- Heatstroke,Stroke/CVA,Stroke/CVA,22
-T67.0,xHeat Related- Heatstroke,Heat Related- Heatstroke,Stroke/CVA,Stroke/CVA,2
+T67.0,Heat Related- Heatstroke,Heat Related- Heatstroke,Environmental,Heat Stroke,22
+T67.0,xHeat Related- Heatstroke,Heat Related- Heatstroke,Environmental,Heat Stroke,2
 F10.9,Drug Use/Overdose: Alcohol,Drug Use/Overdose: Alcohol,Substance Use/Overdose,Alcohol Intoxication,565
 F10.9,Drug Use/Overdose - Alcohol,Drug Use/Overdose - Alcohol,Substance Use/Overdose,Alcohol Intoxication,470
 F10.23,Alcohol Withdrawal,Alcohol Withdrawal,Substance Use/Overdose,Alcohol Withdrawal,119
@@ -361,12 +361,12 @@ S29.022D,Trauma: Laceration/Open Wound- Upper Back,Trauma: Laceration/Open Wound
 S76.029A,Trauma: Laceration/Open Wound- Hip,Trauma: Laceration/Open Wound- Hip,Trauma - Blunt/Other,Laceration/Open Wound,6
 S46.829A,Trauma: Laceration/Open Wound- Shoulder,Trauma: Laceration/Open Wound- Shoulder,Trauma - Blunt/Other,Laceration/Open Wound,5
 S11.01,Trauma: Laceration/Open Wound- Throat,Trauma: Laceration/Open Wound- Throat,Trauma - Blunt/Other,Laceration/Open Wound,2
-T07,Trauma: Multiple Injuries,Trauma: Multiple Injuries,Trauma - Blunt/Other,Multisystem Trauma,232
+T07,Trauma: Multiple Injuries,Trauma: Multiple Injuries,Multisystem Trauma,Multisystem Trauma,232
 S27.0,Trauma: Pneumothorax,Trauma: Pneumothorax,Trauma - Blunt/Other,Pneumothorax,3
 S34.109,Trauma: Other Injury- Spinal Cord Lumbar,Trauma: Other Injury- Spinal Cord Lumbar,Trauma - Blunt/Other,Spinal Cord Injury,8
 S14.109,Trauma: Other Injury- Spinal Cord Cervical,Trauma: Other Injury- Spinal Cord Cervical,Trauma - Blunt/Other,Spinal Cord Injury,5
 S24.109,Trauma: Other Injury- Spinal Cord Thoracic,Trauma: Other Injury- Spinal Cord Thoracic,Trauma - Blunt/Other,Spinal Cord Injury,2
-T79.4,Shock- Traumatic,Shock- Traumatic,Trauma - Blunt/Other,Traumatic Shock,2
-T79.4,xShock- Traumatic,Shock- Traumatic,Trauma - Blunt/Other,Traumatic Shock,1
+T79.4,Shock- Traumatic,Shock- Traumatic,Traumatic Shock,Traumatic Shock,2
+T79.4,xShock- Traumatic,Shock- Traumatic,Traumatic Shock,Traumatic Shock,1
 NA,Not Applicable,Not Applicable,Unknown/Not Recorded,Not Applicable/Not Recorded,20
 7701001,Not Applicable,Not Applicable,Unknown/Not Recorded,Not Applicable/Not Recorded,5
