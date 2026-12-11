@@ -38,6 +38,13 @@ arguments will be ignored.}
 A logical value that determines whether decimal marks should always appear
 even if there are no decimal digits to display after formatting (e.g., \code{23}
 becomes \code{23.} if \code{FALSE}). By default trailing decimal marks are not shown.}
+    \item{\code{drop_leading_zero}}{\emph{Drop the leading zero}
+
+\verb{scalar<logical>} // \emph{default:} \code{FALSE}
+
+A logical value that determines whether a leading zero should be dropped
+from values between -1 and 1. When set to \code{TRUE}, a value such as \code{0.75}
+will be formatted as \code{.75} and \code{-0.35} will be formatted as \code{-.35}.}
     \item{\code{use_seps}}{\emph{Use digit group separators}
 
 \verb{scalar<logical>} // \emph{default:} \code{TRUE}

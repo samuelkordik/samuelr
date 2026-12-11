@@ -1,7 +1,7 @@
 Package: samuelr
 Type: Package
 Title: Samuel Kordik's Personal R package
-Version: 0.1.2
+Version: 0.2.0
 Authors@R: c(
     person(
       "Samuel", "Kordik",
@@ -46,4 +46,4 @@ Imports:
     withr
 Depends: 
     R (>= 3.5)
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
